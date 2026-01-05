@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Modern SaaS Homepage</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: "Segoe UI", system-ui, sans-serif;
+        background: linear-gradient(135deg, #eef2ff, #f8fafc);
+        color: #111827;
+    }
+
+    .container {
+        max-width: 1100px;
+        margin: auto;
+        padding: 60px 30px;
+    }
+
+    /* ---------- Header ---------- */
+    .step {
+        display: inline-block;
+        background: #4f46e5;
+        color: #fff;
+        padding: 8px 18px;
+        border-radius: 20px;
+        font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 20px;
+    }
+
+    h1 {
+        font-size: 36px;
+        margin: 0;
+    }
+
+    .subtitle {
+        font-size: 18px;
+        color: #6b7280;
+        margin-top: 12px;
+        max-width: 750px;
+    }
+
+    /* ---------- Choice Cards ---------- */
+    .options {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+        margin-top: 50px;
+    }
+
+    .card {
+        background: #fff;
+        border: 2px solid #e5e7eb;
+        border-radius: 18px;
+        padding: 30px;
+        transition: 0.3s ease;
+        cursor: pointer;
+    }
+
+    .card:hover {
+        border-color: #6366f1;
+        transform: translateY(-6px);
+        box-shadow: 0 14px 30px rgba(99,102,241,0.25);
+    }
+
+    .card h3 {
+        margin-top: 0;
+        font-size: 22px;
+    }
+
+    .card p {
+        color: #6b7280;
+        line-height: 1.6;
+    }
+
+    /* ---------- Pricing ---------- */
+    .pricing {
+        margin-top: 90px;
+        text-align: center;
+    }
+
+    .pricing h2 {
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+
+    .pricing p {
+        color: #6b7280;
+        font-size: 18px;
+        margin-bottom: 50px;
+    }
+
+    .pricing-cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 30px;
+    }
+
+    .price-card {
+        background: #ffffff;
+        border-radius: 20px;
+        padding: 35px 30px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        transition: 0.3s ease;
+    }
+
+    .price-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+    }
+
+    .price-title {
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .price {
+        font-size: 42px;
+        font-weight: 700;
+        margin: 20px 0;
+        color: #4f46e5;
+    }
+
+    .price span {
+        font-size: 16px;
+        color: #6b7280;
+    }
+
+    .features {
+        list-style: none;
+        padding: 0;
+        margin: 30px 0;
+    }
+
+    .features li {
+        padding: 8px 0;
+        color: #374151;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 14px 32px;
+        background: linear-gradient(135deg, #6366f1, #3b82f6);
+        color: #fff;
+        text-decoration: none;
+        border-radius: 14px;
+        font-weight: 600;
+        transition: 0.2s ease;
+    }
+
+    .btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 30px rgba(59,130,246,0.4);
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <span class="step">Step 1</span>
+    <h1>Design Modern SaaS Homepage</h1>
+    <p class="subtitle">
+        Choose your SaaS approach and pricing plan to launch
+        a high-converting modern web product.
+    </p>
+
+    <!-- Choices -->
+    <div class="options">
+        <div class="card">
+            <h3>Marketing Focused</h3>
+            <p>High-impact hero sections, testimonials, and CTA-driven design.</p>
+        </div>
+
+        <div class="card">
+            <h3>Product-Led</h3>
+            <p>Product demos, onboarding flows, and quick activation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Enterprise SaaS</h3>
+            <p>Security, trust badges, integrations, and scalable layout.</p>
+        </div>
+    </div>
+
+    <!-- Pricing -->
+    <section class="pricing">
+        <h2>Simple, Transparent Pricing</h2>
+        <p>No hidden fees. Cancel anytime.</p>
+
+        <div class="pricing-cards">
+            <div class="price-card">
+                <div class="price-title">Starter</div>
+                <div class="price">₹499<span>/month</span></div>
+                <ul class="features">
+                    <li>✔ Basic SaaS Layout</li>
+                    <li>✔ Responsive Design</li>
+                    <li>✔ Email Support</li>
+                </ul>
+                <a href="#" class="btn">Get Started</a>
+            </div>
+
+            <div class="price-card">
+                <div class="price-title">Professional</div>
+                <div class="price">₹999<span>/month</span></div>
+                <ul class="features">
+                    <li>✔ Advanced UI Components</li>
+                    <li>✔ Analytics Integration</li>
+                    <li>✔ Priority Support</li>
+                </ul>
+                <a href="#" class="btn">Most Popular</a>
+            </div>
+
+            <div class="price-card">
+                <div class="price-title">Enterprise</div>
+                <div class="price">₹1999<span>/month</span></div>
+                <ul class="features">
+                    <li>✔ Custom Design</li>
+                    <li>✔ Dedicated Manager</li>
+                    <li>✔ 24/7 Support</li>
+                </ul>
+                <a href="#" class="btn">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
